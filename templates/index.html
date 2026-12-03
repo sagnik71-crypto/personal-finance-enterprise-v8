@@ -577,10 +577,7 @@
         });
         // Auth Logic (Tier 1 -> Tier 2 Transition)
         function triggerGoogleSignIn() {
-            state.authenticated = true;
-            state.user = { name: "Sagnik Guha", email: "sagnikguha2010@gmail.com" };
-            renderAuthStatus();
-            switchToTier2();
+            window.location.href = "/login/google";
         }
 
         function demoGuestAccess() {
